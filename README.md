@@ -4,7 +4,7 @@
 
 ## 遊び方
 
-1. [Release](https://github.com/nutena/sajp-client/releases/tag/2026.11.30.1) から `SAJP.zip` をダウンロードします。
+1. [Release](https://github.com/nutena/sajp-client/releases/tag/2026.12.01.04) から `SAJP.zip` をダウンロードします。
 2. zip を好きな場所に展開します。`StoneAge` フォルダーができます。
 3. `StoneAge` フォルダーの **`SAJP.exe`** を開きます。
    - 最初の1回は全ファイルの確認に30秒ほどかかります。
