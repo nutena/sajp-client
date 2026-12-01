@@ -25,4 +25,4 @@
 
 ## 連絡先
 
-- げこ（[@Mhugwk](https://x.com/Mhugwk)）
+- [@Mhugwk](https://x.com/Mhugwk)
